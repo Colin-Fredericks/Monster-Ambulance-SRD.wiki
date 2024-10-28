@@ -12,4 +12,4 @@ There are several games that use a similar kind of dice mechanic to the one in M
 * Snags in this game are Hitches in some others. Some games have extra rules if *all* your dice come up a 1, but Monster Ambulance doesn't.
 * Stress is sometimes Stress, but it sometimes gets replaced by Complications, Trauma, or Life Points.
 
-It's a very flexible game system. You can do a lot just by renaming things and 
+It's a very flexible game system. You can do a lot just by renaming things and

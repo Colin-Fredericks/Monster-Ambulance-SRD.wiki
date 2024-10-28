@@ -56,7 +56,7 @@ Callings do not have Knacks, but they change the types of Knacks that are availa
 
 ## Relationships
 
-Relationships indicate the bonds you have with your fellow employees at GMMH. You start with one relationship at d4 and one at d8. You should name each person and say what job they have in the hospital. Go ahead and make someone up!* Your relationship with everyone else in the hospital is technically at a d6, but you don't need to write those down.
+Relationships indicate the bonds you have with your fellow employees at GMMH. You start with one relationship at d4 and one at d8. You should name each person and say what job they have in the hospital. Go ahead and make someone up! Your relationship with everyone else in the hospital is technically at a d6, but you don't need to write those down.
 
 The higher your relationship die is, the stronger your connection is with that person and the more likely they would be to do you a favor. Your d4 die is an exception: that's your Nemesis, someone you have a strong negative relationship to. We'll talk more about that later. Just know that there will always be someone in the hospital who's out to make your life harder.
 
@@ -72,7 +72,7 @@ You should come up with two starting Situations. These are things your character
 
 The GM will probably come up with other Situations as the game goes on, but a lot of the plot in the game comes from the characters working to resolve their own Situations.
 
-Situations have their own dice pool, which is like the dice pool from an Emergency* in that it provides difficulty and pacing.
+Situations have their own dice pool, which is like the dice pool from an Emergency in that it provides difficulty and pacing.
 
 ## Hallmarks
 
@@ -129,4 +129,4 @@ If you are the Driver, name your ambulance. If you do not name it, its name is S
 
 You need to decide whether you're a monster or a human, and roughly what you look like. The game rules literally do not care about this one whit (and neither do the fine people of Monstropolis), but it will help with descriptions.
 
-Finally, you need an accent. No, not a vocal one,** a visual one. A cue that it's you. Do you always carry a white-and-red bag? Do you wear a Pan Pride pin? Do you have a nail file in your shirt pocket that you use while you're on the phone? If you had a doppelgänger, what unique giveaway would let someone know it's not you? That's your accent. Again, not a game-rules thing, just helps with descriptions.
+Finally, you need an accent. No, not a vocal one, a visual one. A cue that it's you. Do you always carry a white-and-red bag? Do you wear a Pan Pride pin? Do you have a nail file in your shirt pocket that you use while you're on the phone? If you had a doppelgänger, what unique giveaway would let someone know it's not you? That's your accent. Again, not a game-rules thing, just helps with descriptions.
