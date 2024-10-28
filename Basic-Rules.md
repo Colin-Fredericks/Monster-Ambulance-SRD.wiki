@@ -39,7 +39,7 @@ Rolling to help is a special roll: it's the only one in the game with no opposit
 If you succeed, you can hand your Effect die to a teammate, and they can either...
 
 * **Add it into their dice pool** when they roll, or...
-* **Revive a Calling**, giving it a temporary rating equal to the Effect die (see page 24).
+* **Revive a Calling**, giving it a temporary rating equal to the Effect die.
 
 If you fail, nothing changes.
 
@@ -57,11 +57,11 @@ All rolls are opposed, meaning someone will roll against you. The typical dice p
 
 Each patient has their own Emergency, and each storyline in the hospital has its own Situation. That may sound like a lot to keep track of, but you're typically only dealing with one or two at a time, three at the most.
 
-**Emergencies** indicate how much danger a patient is in. They typically start at 4d6+d10, plus the ambulance’s current Breakdown and the driver’s current Exhaustion. If you want to switch up the ratings, see page 35 for some benchmarks.
+**Emergencies** indicate how much danger a patient is in. They typically start at 4d6+d10, plus the ambulance’s current Breakdown and the driver’s current Exhaustion.
 
 Patients Issues can change the total of your roll. These include Endangered, Pained, and Obnoxious, rated -1, +0, and +1 (though not always in that order). For more detail see the Treatment Rules.
 
-Each storyline in the game has a **Situation**, which also usually starts around 2d6+d10 plus a character’s current Exhaustion and Insecurity. Page 50 has some benchmarks. The higher they are, the closer they are to resolving badly, and the lower they are, the closer they are to resolving well.
+Each storyline in the game has a **Situation**, which also usually starts around 2d6+d10 plus a character’s current Exhaustion and Insecurity. The higher they are, the closer they are to resolving badly, and the lower they are, the closer they are to resolving well.
 
 Like patients, NPCs also have Issues: Stickler, Dramallama, and Obnoxious, rated -1, +0, and +1 (again, not always in that order). For more detail see the Chatting Rules.
 
@@ -106,7 +106,7 @@ On a typical roll in this game, if you don't roll a Snag, the players are more l
 
 When the GM ends an action scene by taking 2d12 out of the Emergency or Situation, that event ends in failure for the team.
 
-What this means can vary from game to game. Your group should talk before the game starts to decide how serious and emotionally charged the events of the game will be. See page 34 for guidelines on Emergencies, or page 50 for Situations.
+What this means can vary from game to game. Your group should talk before the game starts to decide how serious and emotionally charged the events of the game will be.
 
 ## Special Terms
 

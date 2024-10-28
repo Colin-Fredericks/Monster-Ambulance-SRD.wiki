@@ -68,7 +68,7 @@ For future reference, you can have a maximum of 5 relationships at a time.
 
 ## Situations
 
-You should come up with two starting Situations. These are things your character wants to achieve, or things going on around your character that need resolution. Situations must be things that can be resolved with help from the NPCs in the hospital, which still allows a pretty broad range. The GM will help you rate these situations. See page 50 for some examples.
+You should come up with two starting Situations. These are things your character wants to achieve, or things going on around your character that need resolution. Situations must be things that can be resolved with help from the NPCs in the hospital, which still allows a pretty broad range. The GM will help you rate these situations.
 
 The GM will probably come up with other Situations as the game goes on, but a lot of the plot in the game comes from the characters working to resolve their own Situations.
 
@@ -98,14 +98,14 @@ Plot Points are mostly useful for activating Knacks, but if you don't have anyth
 ### When do I gain Plot Points?
 
 * When you decide to use a Hallmark at d4 instead of d8.
-* When you roll a Snag (page 20).
+* When you roll a Snag.
 * When a Knack says so.
 
 ## Knacks
 
 You'll have three Career Knacks to start with, from the lists on pages 57-61. You have a d6 Knack from one Calling, and both a d6 and a d8 Knack in another Calling. (Remember, they all come from your Career.)
 
-You'll also have two Relationship Knacks (page 62). One will be a d6-level Knack for your d8 relationship, and the other will be a d4-level Knack for your Nemesis relationship.
+You'll also have two Relationship Knacks. One will be a d6-level Knack for your d8 relationship, and the other will be a d4-level Knack for your Nemesis relationship.
 
 Finally, don’t forget about the Hallmark Knack that lets you swap your usual d8 for a d4 and a Plot Point.
 
@@ -115,13 +115,13 @@ Your character sheet should have room for two Stress ratings (three if you're th
 
 * **Exhaustion**, which indicates how tired your character is. If this is ever stepped up above d12, you fall asleep on the job and can't be woken up until the end of the scene.
 * **Insecurity**, which indicates how willing (or not) you are to talk to other people. If this is ever stepped up above d12, you leave the scene in distress, possibly stress-eating in the cafeteria or hiding in a broom closet. You can't take any more social actions this scene, but you'll shake it off when the next ambulance call comes in.
-* **Breakdown** is the Stress that the Driver tracks. It's actually not about how broken-down the ambulance is, it's about how non-functional it is. The difference is that you can have an ambulance with smoke coming out of the engine, one wheel missing, and the music stuck on Stayin' Alive [repeat 1], and in this game a good enough Driver can still keep it going regardless. When Breakdown is stepped up above d12, the ambulance stops working and the action scene is over. See page 23 for consequences.
+* **Breakdown** is the Stress that the Driver tracks. It's actually not about how broken-down the ambulance is, it's about how non-functional it is. The difference is that you can have an ambulance with smoke coming out of the engine, one wheel missing, and the music stuck on Stayin' Alive [repeat 1], and in this game a good enough Driver can still keep it going regardless. When Breakdown is stepped up above d12, the ambulance stops working and the action scene is over.
 
 All of these start each shift rated at d6. You're always a little frazzled, and the Ambulance is never perfect.*
 
 ## Other Details
 
-As a group, with all players and the GM, you need to talk about the effects of a failed ambulance ride (see page 23) and how serious you want the consequences to be. You also need to talk about how you're going to handle descriptions of injuries (page 37) and flirting (page 45). Do not skip this step. This is a medical game with a Romance stat. These things will come up every session.
+As a group, with all players and the GM, you need to talk about the effects of a failed ambulance ride and how serious you want the consequences to be. You also need to talk about how you're going to handle descriptions of injuries and flirting. Do not skip this step. This is a medical game with a Romance stat. These things will come up every session.
 
 You need a name. Before you start playing. No you cannot be named "The Nameless One," David, we did that last time, just pick a name, literally any name, silly names are fine this is a silly game.
 
