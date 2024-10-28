@@ -16,8 +16,8 @@ The game alternates back and forth between **action** scenes (which happen in th
 
 ## Table of Contents
 
-* [Basic Rules](Basic-Rules.md)
-* [Character Creation](Character-Creation.md)
+* [Basic Rules](Basic-Rules)
+* [Character Creation](Character-Creation)
 * [Driving] (coming up)
 * [Treatment] (coming up)
 * [Chatting] (coming up)
