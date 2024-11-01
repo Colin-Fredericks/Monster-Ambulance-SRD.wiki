@@ -103,7 +103,7 @@ Plot Points are mostly useful for activating Knacks, but if you don't have anyth
 
 ## Knacks
 
-You'll have three Career Knacks to start with, from the lists on pages 57-61. You have a d6 Knack from one Calling, and both a d6 and a d8 Knack in another Calling. (Remember, they all come from your Career.)
+You'll have three Career Knacks to start with. You have a d6 Knack from one Calling, and both a d6 and a d8 Knack in another Calling. (Remember, they all come from your Career.)
 
 You'll also have two Relationship Knacks. One will be a d6-level Knack for your d8 relationship, and the other will be a d4-level Knack for your Nemesis relationship.
 

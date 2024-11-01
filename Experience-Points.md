@@ -12,6 +12,6 @@ You can also spend 12 XP to step up one of your Callings, except for the d4 one.
 
 Your Career and Hallmark dice don't change.
 
-You don't change Relationships with XP; those shift as a result of resolving Situations (see page 50).
+You don't change Relationships with XP; those shift as a result of resolving Situations.
 
 That’s it. That’s the whole chapter.
