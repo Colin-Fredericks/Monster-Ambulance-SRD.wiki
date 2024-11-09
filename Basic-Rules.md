@@ -19,7 +19,9 @@ Details are given in the more specific rule sections later on.
 ### Totals and Effect Dice
 
 Normally you're going to have three dice. You'll pick two of those to add together for your **total**, and one to be your **effect die**. The numerical total determines whether you succeed, and the size of the effect die (d6, d8, etc.) determines the impact of your success, so you'll often be making a choice about whether to include your highest numbers or the largest dice.
+
 If you have more than three dice, you still just pick 2 for the total and 1 for the effect. If you have just 1 or 2 dice, you use them to make your total and the effect die is a d4.
+
 You've got special abilities called Knacks that change things. We'll get to those later.
 
 ### Snags
