@@ -2,7 +2,7 @@
 
 Monster Ambulance uses a central set of rules: one player and the GM both make a dice pool, roll them, and pick out certain dice to compare to each other. The higher roll wins, with players winning ties. This system gets used with a few modifications for driving, medical treatment, and chatting.
 
-Before we we dive into the details, one overriding rule for this game: *Anything that happens outside the scope of the team's job and workplace does not get played out.* If you're going out for mini-golf hoping to beat your best friend, you mention that as you leave the scene – and then the camera smash-cuts to you crying on a bench because you got whupped so bad*. You flirt with that doctor in the hospital, your date happens entirely between scenes, and you get to high-five the ambulance driver about it when the next scene starts.**
+Before we we dive into the details, one overriding rule for this game: *Anything that happens outside the scope of the team's job and workplace does not get played out.* If you're going out for mini-golf hoping to beat your best friend, you mention that as you leave the scene – and then the camera smash-cuts to you crying on a bench because you got whupped so bad*. You flirt with that doctor in the hospital, your date happens entirely between scenes, and you get to high-five the ambulance driver about it when the next scene starts.
 
 ## Dice Pools
 
