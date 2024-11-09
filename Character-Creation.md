@@ -31,13 +31,24 @@ Most of the people you'll portray are minor NPCs – they're not unimportant, bu
 
 Play Horde if you want to ham it up, act like a goofball, do the voices, and give the players an opening to be cool. You'll also need to be ok with not having your own long-lasting character.
 
-## Horde Rules
+#### Horde Rules
 
 The Horde player has some GM-type powers (like rolling the Emergency dice), but not all of them. Specifically, the GM gets to control things that influence the pacing of the game. For future reference, here's the list of what the Horde player can and cannot do.
 
-The Horde player can: Roll opposition dice. Describe patients and NPCs. Choose and describe actions for them. Choose what happens on a failed roll. Decide how serious a patient's symptoms look.
+The Horde player can:
 
-The Horde player cannot: Set dice pools for Emergencies or Situations. End a scene by removing 2d12 from a pool. Spend extra dice in a pool. Set the number of cards in the map deck.
+* Roll opposition dice.
+* Describe patients and NPCs.
+* Choose and describe actions for them.
+* Choose what happens on a failed roll.
+* Decide how serious a patient's symptoms look.
+
+The Horde player cannot:
+
+* Set dice pools for Emergencies or Situations.
+* Set the number of cards in the map deck.
+* Spend extra dice in a pool.
+* End a scene by removing 2d12 from a pool.
 
 ## Callings
 
