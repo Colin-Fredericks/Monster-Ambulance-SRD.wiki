@@ -24,4 +24,3 @@ The game alternates back and forth between **action** scenes (which happen in th
 * [Situations](Situations)
 * [Experience Points](Experience-Points)
 * [Knacks](Kacks)
-* [Equivalencies](Equivalencies)
